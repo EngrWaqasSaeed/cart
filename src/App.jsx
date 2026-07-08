@@ -1,11 +1,11 @@
 import React from 'react'
-import card from './componets/card'
+import Card from './componets/Card'
+import { Bookmark } from 'lucide-react'
 const App = () => {
   return (
-    <div>
-      hello
-      <card />
-    </div>
+    <>
+      <Card />
+    </>
   )
 }
 
